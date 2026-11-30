@@ -91912,7 +91912,32 @@
         "correct": true,
         "settled_at": "2026-11-28T16:35:04.072318+00:00"
       }
+    },
+    "tml-2026-M-DC-2026-FLS-M-ITA-ESP-01-1": {
+      "match_id": "tml-2026-M-DC-2026-FLS-M-ITA-ESP-01-1",
+      "commence_time": "2026-11-29T00:00:00+00:00",
+      "tournament": "Davis Cup Finals F: ITA vs ESP",
+      "surface": "Hard",
+      "player1": "Lorenzo Musetti",
+      "player2": "Rafael Jodar",
+      "bookmakers": {},
+      "prediction": {
+        "p1_name": "Lorenzo Musetti",
+        "p2_name": "Rafael Jodar",
+        "p1_prob": 0.3836,
+        "p2_prob": 0.6164,
+        "predicted_winner": "Rafael Jodar",
+        "confidence": "high",
+        "p1_edge": null,
+        "p2_edge": null
+      },
+      "collected_at": "2026-11-30T05:52:32.521209+00:00",
+      "result": {
+        "winner": "Lorenzo Musetti",
+        "correct": false,
+        "settled_at": "2026-11-30T05:52:32.521209+00:00"
+      }
     }
   },
-  "last_updated": "2026-11-28T16:35:04.133490+00:00"
+  "last_updated": "2026-11-30T05:52:32.535873+00:00"
 }
