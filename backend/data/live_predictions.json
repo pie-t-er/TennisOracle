@@ -91937,7 +91937,57 @@
         "correct": false,
         "settled_at": "2026-11-30T05:52:32.521209+00:00"
       }
+    },
+    "tml-2026-7696-3": {
+      "match_id": "tml-2026-7696-3",
+      "commence_time": "2026-12-09T00:00:00+00:00",
+      "tournament": "Next Gen ATP Finals",
+      "surface": "Hard",
+      "player1": "Darwin Blanch",
+      "player2": "Federico Cina",
+      "bookmakers": {},
+      "prediction": {
+        "p1_name": "Darwin Blanch",
+        "p2_name": "Federico Cina",
+        "p1_prob": 0.4413,
+        "p2_prob": 0.5587,
+        "predicted_winner": "Federico Cina",
+        "confidence": "medium",
+        "p1_edge": null,
+        "p2_edge": null
+      },
+      "collected_at": "2026-12-09T23:00:51.569298+00:00",
+      "result": {
+        "winner": "Darwin Blanch",
+        "correct": false,
+        "settled_at": "2026-12-09T23:00:51.569298+00:00"
+      }
+    },
+    "tml-2026-7696-4": {
+      "match_id": "tml-2026-7696-4",
+      "commence_time": "2026-12-09T00:00:00+00:00",
+      "tournament": "Next Gen ATP Finals",
+      "surface": "Hard",
+      "player1": "Martin Landaluce",
+      "player2": "Joel Schwaerzler",
+      "bookmakers": {},
+      "prediction": {
+        "p1_name": "Martin Landaluce",
+        "p2_name": "Joel Schwaerzler",
+        "p1_prob": 0.6495,
+        "p2_prob": 0.3505,
+        "predicted_winner": "Martin Landaluce",
+        "confidence": "high",
+        "p1_edge": null,
+        "p2_edge": null
+      },
+      "collected_at": "2026-12-09T23:00:51.654539+00:00",
+      "result": {
+        "winner": "Martin Landaluce",
+        "correct": true,
+        "settled_at": "2026-12-09T23:00:51.654539+00:00"
+      }
     }
   },
-  "last_updated": "2026-11-30T05:52:32.535873+00:00"
+  "last_updated": "2026-12-09T23:00:51.667811+00:00"
 }
