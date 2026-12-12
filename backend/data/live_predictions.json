@@ -92037,7 +92037,82 @@
         "correct": true,
         "settled_at": "2026-12-11T07:54:16.417068+00:00"
       }
+    },
+    "tml-2026-7696-10": {
+      "match_id": "tml-2026-7696-10",
+      "commence_time": "2026-12-11T00:00:00+00:00",
+      "tournament": "Next Gen ATP Finals",
+      "surface": "Hard",
+      "player1": "Rei Sakamoto",
+      "player2": "Moise Kouame",
+      "bookmakers": {},
+      "prediction": {
+        "p1_name": "Rei Sakamoto",
+        "p2_name": "Moise Kouame",
+        "p1_prob": 0.4402,
+        "p2_prob": 0.5598,
+        "predicted_winner": "Moise Kouame",
+        "confidence": "medium",
+        "p1_edge": null,
+        "p2_edge": null
+      },
+      "collected_at": "2026-12-12T01:04:51.079706+00:00",
+      "result": {
+        "winner": "Rei Sakamoto",
+        "correct": false,
+        "settled_at": "2026-12-12T01:04:51.079706+00:00"
+      }
+    },
+    "tml-2026-7696-11": {
+      "match_id": "tml-2026-7696-11",
+      "commence_time": "2026-12-11T00:00:00+00:00",
+      "tournament": "Next Gen ATP Finals",
+      "surface": "Hard",
+      "player1": "Martin Landaluce",
+      "player2": "Federico Cina",
+      "bookmakers": {},
+      "prediction": {
+        "p1_name": "Martin Landaluce",
+        "p2_name": "Federico Cina",
+        "p1_prob": 0.6029,
+        "p2_prob": 0.3971,
+        "predicted_winner": "Martin Landaluce",
+        "confidence": "high",
+        "p1_edge": null,
+        "p2_edge": null
+      },
+      "collected_at": "2026-12-12T01:04:51.210581+00:00",
+      "result": {
+        "winner": "Martin Landaluce",
+        "correct": true,
+        "settled_at": "2026-12-12T01:04:51.210581+00:00"
+      }
+    },
+    "tml-2026-7696-12": {
+      "match_id": "tml-2026-7696-12",
+      "commence_time": "2026-12-11T00:00:00+00:00",
+      "tournament": "Next Gen ATP Finals",
+      "surface": "Hard",
+      "player1": "Darwin Blanch",
+      "player2": "Joel Schwaerzler",
+      "bookmakers": {},
+      "prediction": {
+        "p1_name": "Darwin Blanch",
+        "p2_name": "Joel Schwaerzler",
+        "p1_prob": 0.5198,
+        "p2_prob": 0.4802,
+        "predicted_winner": "Darwin Blanch",
+        "confidence": "low",
+        "p1_edge": null,
+        "p2_edge": null
+      },
+      "collected_at": "2026-12-12T01:04:51.313321+00:00",
+      "result": {
+        "winner": "Darwin Blanch",
+        "correct": true,
+        "settled_at": "2026-12-12T01:04:51.313321+00:00"
+      }
     }
   },
-  "last_updated": "2026-12-11T07:54:16.429745+00:00"
+  "last_updated": "2026-12-12T01:04:51.330110+00:00"
 }
